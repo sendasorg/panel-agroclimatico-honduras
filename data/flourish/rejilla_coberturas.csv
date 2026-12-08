@@ -1,6 +1,4 @@
 municipio,fecha,dekad,cultivo,pastizal
-Duyure · Choluteca,2025-05-11,2do dek may 2025,7.5,0.0
-Duyure · Choluteca,2025-05-21,3er dek may 2025,71.5,35.5
 Duyure · Choluteca,2025-06-01,1er dek jun 2025,63.5,22.0
 Duyure · Choluteca,2025-06-11,2do dek jun 2025,45.5,12.0
 Duyure · Choluteca,2025-06-21,3er dek jun 2025,22.0,5.0
@@ -42,8 +40,8 @@ Duyure · Choluteca,2026-10-01,1er dek oct 2026,35.5,53.5
 Duyure · Choluteca,2026-10-11,2do dek oct 2026,26.0,34.0
 Duyure · Choluteca,2026-10-21,3er dek oct 2026,14.5,34.0
 Duyure · Choluteca,2026-11-01,1er dek nov 2026,12.5,23.0
-San Antonio De Flores · Choluteca,2025-05-11,2do dek may 2025,0.0,0.0
-San Antonio De Flores · Choluteca,2025-05-21,3er dek may 2025,0.0,0.0
+Duyure · Choluteca,2026-11-11,2do dek nov 2026,3.5,19.5
+Duyure · Choluteca,2026-11-21,3er dek nov 2026,0.0,17.0
 San Antonio De Flores · Choluteca,2025-06-01,1er dek jun 2025,0.0,0.0
 San Antonio De Flores · Choluteca,2025-06-11,2do dek jun 2025,0.0,0.0
 San Antonio De Flores · Choluteca,2025-06-21,3er dek jun 2025,0.0,0.0
@@ -83,8 +81,8 @@ San Antonio De Flores · Choluteca,2026-10-01,1er dek oct 2026,100.0,100.0
 San Antonio De Flores · Choluteca,2026-10-11,2do dek oct 2026,100.0,100.0
 San Antonio De Flores · Choluteca,2026-10-21,3er dek oct 2026,100.0,100.0
 San Antonio De Flores · Choluteca,2026-11-01,1er dek nov 2026,100.0,100.0
-San Isidro · Choluteca,2025-05-11,2do dek may 2025,0.0,0.0
-San Isidro · Choluteca,2025-05-21,3er dek may 2025,0.0,0.0
+San Antonio De Flores · Choluteca,2026-11-11,2do dek nov 2026,98.0,100.0
+San Antonio De Flores · Choluteca,2026-11-21,3er dek nov 2026,95.5,100.0
 San Isidro · Choluteca,2025-06-01,1er dek jun 2025,0.0,0.0
 San Isidro · Choluteca,2025-06-11,2do dek jun 2025,0.0,0.0
 San Isidro · Choluteca,2025-06-21,3er dek jun 2025,0.0,0.0
@@ -126,8 +124,8 @@ San Isidro · Choluteca,2026-10-01,1er dek oct 2026,100.0,66.5
 San Isidro · Choluteca,2026-10-11,2do dek oct 2026,100.0,58.5
 San Isidro · Choluteca,2026-10-21,3er dek oct 2026,100.0,58.5
 San Isidro · Choluteca,2026-11-01,1er dek nov 2026,100.0,83.5
-San Jose · Choluteca,2025-05-11,2do dek may 2025,0.0,0.0
-San Jose · Choluteca,2025-05-21,3er dek may 2025,0.0,0.0
+San Isidro · Choluteca,2026-11-11,2do dek nov 2026,100.0,83.5
+San Isidro · Choluteca,2026-11-21,3er dek nov 2026,100.0,91.5
 San Jose · Choluteca,2025-06-01,1er dek jun 2025,0.0,0.0
 San Jose · Choluteca,2025-06-11,2do dek jun 2025,0.0,0.0
 San Jose · Choluteca,2025-06-21,3er dek jun 2025,0.0,0.0
@@ -168,57 +166,8 @@ San Jose · Choluteca,2026-10-01,1er dek oct 2026,94.5,100.0
 San Jose · Choluteca,2026-10-11,2do dek oct 2026,80.5,100.0
 San Jose · Choluteca,2026-10-21,3er dek oct 2026,89.0,100.0
 San Jose · Choluteca,2026-11-01,1er dek nov 2026,86.0,100.0
-Tocoa · Colon,2025-05-21,3er dek may 2025,100.0,0.0
-Tocoa · Colon,2025-06-01,1er dek jun 2025,0.0,28.5
-Tocoa · Colon,2025-06-11,2do dek jun 2025,0.0,6.5
-Tocoa · Colon,2025-06-21,3er dek jun 2025,2.0,0.0
-Tocoa · Colon,2025-07-01,1er dek jul 2025,3.0,0.0
-Tocoa · Colon,2025-07-11,2do dek jul 2025,3.0,6.0
-Tocoa · Colon,2025-07-21,3er dek jul 2025,3.0,6.0
-Tocoa · Colon,2025-08-01,1er dek ago 2025,1.5,6.0
-Tocoa · Colon,2025-08-11,2do dek ago 2025,1.5,0.0
-Tocoa · Colon,2025-08-21,3er dek ago 2025,1.5,0.0
-Tocoa · Colon,2025-09-01,1er dek sep 2025,0.0,6.0
-Tocoa · Colon,2025-09-11,2do dek sep 2025,0.0,6.5
-Tocoa · Colon,2025-09-21,3er dek sep 2025,0.0,6.0
-Tocoa · Colon,2025-10-01,1er dek oct 2025,0.0,6.0
-Tocoa · Colon,2025-10-11,2do dek oct 2025,0.0,5.5
-Tocoa · Colon,2025-10-21,3er dek oct 2025,0.0,0.0
-Tocoa · Colon,2025-11-01,1er dek nov 2025,1.5,5.5
-Tocoa · Colon,2025-11-11,2do dek nov 2025,1.5,0.0
-Tocoa · Colon,2025-11-21,3er dek nov 2025,0.0,0.0
-Tocoa · Colon,2025-12-01,1er dek dic 2025,0.0,0.0
-Tocoa · Colon,2025-12-11,2do dek dic 2025,0.0,0.0
-Tocoa · Colon,2025-12-21,3er dek dic 2025,0.0,0.0
-Tocoa · Colon,2026-01-01,1er dek ene 2026,0.0,0.0
-Tocoa · Colon,2026-01-11,2do dek ene 2026,0.0,0.0
-Tocoa · Colon,2026-01-21,3er dek ene 2026,0.0,0.0
-Tocoa · Colon,2026-02-01,1er dek feb 2026,0.0,0.0
-Tocoa · Colon,2026-02-11,2do dek feb 2026,0.0,0.0
-Tocoa · Colon,2026-02-21,3er dek feb 2026,0.0,0.0
-Tocoa · Colon,2026-03-01,1er dek mar 2026,0.0,0.0
-Tocoa · Colon,2026-03-11,2do dek mar 2026,0.0,0.0
-Tocoa · Colon,2026-03-21,3er dek mar 2026,0.0,0.0
-Tocoa · Colon,2026-04-01,1er dek abr 2026,0.0,0.0
-Tocoa · Colon,2026-04-11,2do dek abr 2026,0.0,0.0
-Tocoa · Colon,2026-05-21,3er dek may 2026,0.0,0.0
-Tocoa · Colon,2026-06-01,1er dek jun 2026,0.0,0.0
-Tocoa · Colon,2026-06-11,2do dek jun 2026,10.5,0.0
-Tocoa · Colon,2026-06-21,3er dek jun 2026,10.5,6.0
-Tocoa · Colon,2026-07-01,1er dek jul 2026,3.0,0.0
-Tocoa · Colon,2026-07-11,2do dek jul 2026,4.5,0.0
-Tocoa · Colon,2026-07-21,3er dek jul 2026,1.5,6.0
-Tocoa · Colon,2026-08-01,1er dek ago 2026,1.5,6.0
-Tocoa · Colon,2026-08-11,2do dek ago 2026,2.5,6.0
-Tocoa · Colon,2026-08-21,3er dek ago 2026,2.5,6.0
-Tocoa · Colon,2026-09-01,1er dek sep 2026,1.5,6.0
-Tocoa · Colon,2026-09-11,2do dek sep 2026,1.5,6.0
-Tocoa · Colon,2026-09-21,3er dek sep 2026,2.5,12.0
-Tocoa · Colon,2026-10-01,1er dek oct 2026,2.5,6.0
-Tocoa · Colon,2026-10-11,2do dek oct 2026,3.0,5.5
-Tocoa · Colon,2026-10-21,3er dek oct 2026,2.5,5.5
-Tocoa · Colon,2026-11-01,1er dek nov 2026,4.0,5.5
-Humuya · Comayagua,2025-05-11,2do dek may 2025,0.0,0.0
+San Jose · Choluteca,2026-11-11,2do dek nov 2026,78.0,100.0
+San Jose · Choluteca,2026-11-21,3er dek nov 2026,78.0,100.0
 Humuya · Comayagua,2025-06-11,2do dek jun 2025,0.0,0.0
 Humuya · Comayagua,2025-06-21,3er dek jun 2025,0.0,0.0
 Humuya · Comayagua,2025-07-01,1er dek jul 2025,0.0,0.0
@@ -251,7 +200,8 @@ Humuya · Comayagua,2026-09-21,3er dek sep 2026,100.0,39.0
 Humuya · Comayagua,2026-10-01,1er dek oct 2026,50.0,26.0
 Humuya · Comayagua,2026-10-21,3er dek oct 2026,0.0,19.5
 Humuya · Comayagua,2026-11-01,1er dek nov 2026,0.0,21.5
-San Antonio · Copan,2025-05-21,3er dek may 2025,11.0,0.0
+Humuya · Comayagua,2026-11-11,2do dek nov 2026,0.0,21.5
+Humuya · Comayagua,2026-11-21,3er dek nov 2026,0.0,26.0
 San Antonio · Copan,2025-06-01,1er dek jun 2025,0.0,0.0
 San Antonio · Copan,2025-06-11,2do dek jun 2025,0.0,0.0
 San Antonio · Copan,2025-06-21,3er dek jun 2025,0.0,0.0
@@ -292,54 +242,8 @@ San Antonio · Copan,2026-09-11,2do dek sep 2026,7.0,0.0
 San Antonio · Copan,2026-10-01,1er dek oct 2026,9.0,0.0
 San Antonio · Copan,2026-10-21,3er dek oct 2026,0.0,0.0
 San Antonio · Copan,2026-11-01,1er dek nov 2026,0.0,0.0
-La Lima · Cortes,2025-06-01,1er dek jun 2025,10.5,22.0
-La Lima · Cortes,2025-06-11,2do dek jun 2025,7.5,18.0
-La Lima · Cortes,2025-06-21,3er dek jun 2025,2.5,0.0
-La Lima · Cortes,2025-07-01,1er dek jul 2025,2.5,0.0
-La Lima · Cortes,2025-07-11,2do dek jul 2025,2.5,9.0
-La Lima · Cortes,2025-07-21,3er dek jul 2025,2.5,9.0
-La Lima · Cortes,2025-08-01,1er dek ago 2025,0.0,9.0
-La Lima · Cortes,2025-08-11,2do dek ago 2025,0.0,9.0
-La Lima · Cortes,2025-08-21,3er dek ago 2025,0.0,0.0
-La Lima · Cortes,2025-09-01,1er dek sep 2025,0.0,0.0
-La Lima · Cortes,2025-09-11,2do dek sep 2025,2.5,0.0
-La Lima · Cortes,2025-09-21,3er dek sep 2025,0.0,0.0
-La Lima · Cortes,2025-10-01,1er dek oct 2025,0.0,0.0
-La Lima · Cortes,2025-10-11,2do dek oct 2025,0.0,0.0
-La Lima · Cortes,2025-10-21,3er dek oct 2025,0.0,0.0
-La Lima · Cortes,2025-11-01,1er dek nov 2025,0.0,0.0
-La Lima · Cortes,2025-11-11,2do dek nov 2025,0.0,0.0
-La Lima · Cortes,2025-11-21,3er dek nov 2025,0.0,0.0
-La Lima · Cortes,2025-12-01,1er dek dic 2025,0.0,0.0
-La Lima · Cortes,2025-12-11,2do dek dic 2025,0.0,0.0
-La Lima · Cortes,2025-12-21,3er dek dic 2025,0.0,0.0
-La Lima · Cortes,2026-01-01,1er dek ene 2026,0.0,0.0
-La Lima · Cortes,2026-01-11,2do dek ene 2026,0.0,0.0
-La Lima · Cortes,2026-01-21,3er dek ene 2026,0.0,0.0
-La Lima · Cortes,2026-02-01,1er dek feb 2026,0.0,0.0
-La Lima · Cortes,2026-02-11,2do dek feb 2026,0.0,0.0
-La Lima · Cortes,2026-02-21,3er dek feb 2026,0.0,0.0
-La Lima · Cortes,2026-03-01,1er dek mar 2026,0.0,0.0
-La Lima · Cortes,2026-03-11,2do dek mar 2026,0.0,0.0
-La Lima · Cortes,2026-03-21,3er dek mar 2026,0.0,0.0
-La Lima · Cortes,2026-05-21,3er dek may 2026,33.5,0.0
-La Lima · Cortes,2026-06-01,1er dek jun 2026,3.5,0.0
-La Lima · Cortes,2026-06-11,2do dek jun 2026,5.0,0.0
-La Lima · Cortes,2026-06-21,3er dek jun 2026,7.5,0.0
-La Lima · Cortes,2026-07-01,1er dek jul 2026,14.5,0.0
-La Lima · Cortes,2026-07-11,2do dek jul 2026,20.0,45.5
-La Lima · Cortes,2026-07-21,3er dek jul 2026,37.5,45.5
-La Lima · Cortes,2026-08-01,1er dek ago 2026,47.5,45.5
-La Lima · Cortes,2026-08-11,2do dek ago 2026,55.0,45.5
-La Lima · Cortes,2026-08-21,3er dek ago 2026,42.5,36.5
-La Lima · Cortes,2026-09-01,1er dek sep 2026,37.5,36.5
-La Lima · Cortes,2026-09-11,2do dek sep 2026,37.5,27.5
-La Lima · Cortes,2026-09-21,3er dek sep 2026,31.5,22.0
-La Lima · Cortes,2026-10-01,1er dek oct 2026,20.5,9.0
-La Lima · Cortes,2026-10-11,2do dek oct 2026,23.0,18.0
-La Lima · Cortes,2026-10-21,3er dek oct 2026,21.0,9.0
-La Lima · Cortes,2026-11-01,1er dek nov 2026,18.5,9.0
-Pimienta · Cortes,2025-05-21,3er dek may 2025,33.5,62.5
+San Antonio · Copan,2026-11-11,2do dek nov 2026,0.0,0.0
+San Antonio · Copan,2026-11-21,3er dek nov 2026,0.0,0.0
 Pimienta · Cortes,2025-06-01,1er dek jun 2025,11.0,5.5
 Pimienta · Cortes,2025-06-11,2do dek jun 2025,11.0,5.5
 Pimienta · Cortes,2025-06-21,3er dek jun 2025,0.0,0.0
@@ -383,7 +287,8 @@ Pimienta · Cortes,2026-10-01,1er dek oct 2026,0.0,0.0
 Pimienta · Cortes,2026-10-11,2do dek oct 2026,0.0,0.0
 Pimienta · Cortes,2026-10-21,3er dek oct 2026,11.0,0.0
 Pimienta · Cortes,2026-11-01,1er dek nov 2026,11.0,0.0
-San Francisco  De Yojoa · Cortes,2025-05-11,2do dek may 2025,0.0,0.0
+Pimienta · Cortes,2026-11-11,2do dek nov 2026,0.0,0.0
+Pimienta · Cortes,2026-11-21,3er dek nov 2026,0.0,0.0
 San Francisco  De Yojoa · Cortes,2025-06-01,1er dek jun 2025,0.0,0.0
 San Francisco  De Yojoa · Cortes,2025-06-11,2do dek jun 2025,0.0,0.0
 San Francisco  De Yojoa · Cortes,2025-06-21,3er dek jun 2025,0.0,0.0
@@ -426,8 +331,8 @@ San Francisco  De Yojoa · Cortes,2026-09-21,3er dek sep 2026,0.0,0.0
 San Francisco  De Yojoa · Cortes,2026-10-11,2do dek oct 2026,0.0,0.0
 San Francisco  De Yojoa · Cortes,2026-10-21,3er dek oct 2026,0.0,0.0
 San Francisco  De Yojoa · Cortes,2026-11-01,1er dek nov 2026,0.0,0.0
-Guaimaca · Francisco Morazan,2025-05-11,2do dek may 2025,0.0,0.0
-Guaimaca · Francisco Morazan,2025-05-21,3er dek may 2025,20.0,45.0
+San Francisco  De Yojoa · Cortes,2026-11-11,2do dek nov 2026,0.0,0.0
+San Francisco  De Yojoa · Cortes,2026-11-21,3er dek nov 2026,0.0,0.0
 Guaimaca · Francisco Morazan,2025-06-01,1er dek jun 2025,100.0,19.0
 Guaimaca · Francisco Morazan,2025-06-11,2do dek jun 2025,0.0,0.0
 Guaimaca · Francisco Morazan,2025-06-21,3er dek jun 2025,0.0,4.5
@@ -468,8 +373,8 @@ Guaimaca · Francisco Morazan,2026-09-21,3er dek sep 2026,71.5,75.5
 Guaimaca · Francisco Morazan,2026-10-01,1er dek oct 2026,71.5,74.0
 Guaimaca · Francisco Morazan,2026-10-21,3er dek oct 2026,71.5,71.5
 Guaimaca · Francisco Morazan,2026-11-01,1er dek nov 2026,71.5,66.0
-La Libertad · Francisco Morazan,2025-05-11,2do dek may 2025,0.0,0.0
-La Libertad · Francisco Morazan,2025-05-21,3er dek may 2025,0.0,0.0
+Guaimaca · Francisco Morazan,2026-11-11,2do dek nov 2026,71.5,72.0
+Guaimaca · Francisco Morazan,2026-11-21,3er dek nov 2026,75.0,72.0
 La Libertad · Francisco Morazan,2025-06-01,1er dek jun 2025,0.0,0.0
 La Libertad · Francisco Morazan,2025-06-11,2do dek jun 2025,0.0,0.0
 La Libertad · Francisco Morazan,2025-06-21,3er dek jun 2025,0.0,0.0
@@ -509,8 +414,8 @@ La Libertad · Francisco Morazan,2026-10-01,1er dek oct 2026,100.0,100.0
 La Libertad · Francisco Morazan,2026-10-11,2do dek oct 2026,100.0,100.0
 La Libertad · Francisco Morazan,2026-10-21,3er dek oct 2026,100.0,100.0
 La Libertad · Francisco Morazan,2026-11-01,1er dek nov 2026,100.0,100.0
-San Juan · Intibuca,2025-05-11,2do dek may 2025,0.0,0.0
-San Juan · Intibuca,2025-05-21,3er dek may 2025,0.0,0.0
+La Libertad · Francisco Morazan,2026-11-11,2do dek nov 2026,100.0,100.0
+La Libertad · Francisco Morazan,2026-11-21,3er dek nov 2026,100.0,100.0
 San Juan · Intibuca,2025-06-01,1er dek jun 2025,0.0,0.0
 San Juan · Intibuca,2025-06-11,2do dek jun 2025,0.0,0.0
 San Juan · Intibuca,2025-06-21,3er dek jun 2025,0.0,0.0
@@ -549,8 +454,8 @@ San Juan · Intibuca,2026-10-01,1er dek oct 2026,50.0,0.0
 San Juan · Intibuca,2026-10-11,2do dek oct 2026,50.0,0.0
 San Juan · Intibuca,2026-10-21,3er dek oct 2026,50.0,0.0
 San Juan · Intibuca,2026-11-01,1er dek nov 2026,50.0,0.0
-La Paz · La Paz,2025-05-11,2do dek may 2025,0.0,0.0
-La Paz · La Paz,2025-05-21,3er dek may 2025,0.0,5.0
+San Juan · Intibuca,2026-11-11,2do dek nov 2026,50.0,0.0
+San Juan · Intibuca,2026-11-21,3er dek nov 2026,50.0,0.0
 La Paz · La Paz,2025-06-01,1er dek jun 2025,0.0,7.5
 La Paz · La Paz,2025-06-11,2do dek jun 2025,0.0,1.5
 La Paz · La Paz,2025-06-21,3er dek jun 2025,0.0,0.0
@@ -593,7 +498,8 @@ La Paz · La Paz,2026-10-01,1er dek oct 2026,20.0,18.0
 La Paz · La Paz,2026-10-11,2do dek oct 2026,12.5,14.0
 La Paz · La Paz,2026-10-21,3er dek oct 2026,20.0,14.5
 La Paz · La Paz,2026-11-01,1er dek nov 2026,22.0,12.5
-La Iguala · Lempira,2025-05-21,3er dek may 2025,100.0,40.0
+La Paz · La Paz,2026-11-11,2do dek nov 2026,22.0,19.0
+La Paz · La Paz,2026-11-21,3er dek nov 2026,25.0,20.0
 La Iguala · Lempira,2025-06-01,1er dek jun 2025,0.0,0.0
 La Iguala · Lempira,2025-06-21,3er dek jun 2025,0.0,3.5
 La Iguala · Lempira,2025-07-01,1er dek jul 2025,0.0,0.0
@@ -633,8 +539,8 @@ La Iguala · Lempira,2026-10-01,1er dek oct 2026,0.0,0.0
 La Iguala · Lempira,2026-10-11,2do dek oct 2026,0.0,0.0
 La Iguala · Lempira,2026-10-21,3er dek oct 2026,0.0,0.0
 La Iguala · Lempira,2026-11-01,1er dek nov 2026,0.0,0.0
-Santa Cruz · Lempira,2025-05-11,2do dek may 2025,0.0,4.0
-Santa Cruz · Lempira,2025-05-21,3er dek may 2025,0.0,0.0
+La Iguala · Lempira,2026-11-11,2do dek nov 2026,0.0,0.0
+La Iguala · Lempira,2026-11-21,3er dek nov 2026,0.0,0.0
 Santa Cruz · Lempira,2025-06-01,1er dek jun 2025,0.0,0.0
 Santa Cruz · Lempira,2025-06-11,2do dek jun 2025,0.0,0.0
 Santa Cruz · Lempira,2025-06-21,3er dek jun 2025,0.0,0.0
@@ -675,6 +581,8 @@ Santa Cruz · Lempira,2026-10-01,1er dek oct 2026,0.0,0.0
 Santa Cruz · Lempira,2026-10-11,2do dek oct 2026,0.0,0.0
 Santa Cruz · Lempira,2026-10-21,3er dek oct 2026,0.0,0.0
 Santa Cruz · Lempira,2026-11-01,1er dek nov 2026,0.0,0.0
+Santa Cruz · Lempira,2026-11-11,2do dek nov 2026,0.0,0.0
+Santa Cruz · Lempira,2026-11-21,3er dek nov 2026,0.0,0.0
 Talgua · Lempira,2025-06-01,1er dek jun 2025,0.0,0.0
 Talgua · Lempira,2025-06-21,3er dek jun 2025,0.0,0.0
 Talgua · Lempira,2025-07-01,1er dek jul 2025,0.0,0.0
@@ -711,7 +619,8 @@ Talgua · Lempira,2026-10-01,1er dek oct 2026,0.0,0.0
 Talgua · Lempira,2026-10-11,2do dek oct 2026,0.0,0.0
 Talgua · Lempira,2026-10-21,3er dek oct 2026,0.0,0.0
 Talgua · Lempira,2026-11-01,1er dek nov 2026,0.0,0.0
-La Labor · Ocotepeque,2025-05-21,3er dek may 2025,11.5,37.5
+Talgua · Lempira,2026-11-11,2do dek nov 2026,0.0,0.0
+Talgua · Lempira,2026-11-21,3er dek nov 2026,0.0,0.0
 La Labor · Ocotepeque,2025-06-01,1er dek jun 2025,0.0,0.0
 La Labor · Ocotepeque,2025-06-11,2do dek jun 2025,0.0,0.0
 La Labor · Ocotepeque,2025-06-21,3er dek jun 2025,0.0,0.0
@@ -749,7 +658,8 @@ La Labor · Ocotepeque,2026-10-01,1er dek oct 2026,50.0,0.0
 La Labor · Ocotepeque,2026-10-11,2do dek oct 2026,50.0,0.0
 La Labor · Ocotepeque,2026-10-21,3er dek oct 2026,45.5,0.0
 La Labor · Ocotepeque,2026-11-01,1er dek nov 2026,45.5,0.0
-El Rosario · Olancho,2025-05-21,3er dek may 2025,61.0,44.5
+La Labor · Ocotepeque,2026-11-11,2do dek nov 2026,50.0,0.0
+La Labor · Ocotepeque,2026-11-21,3er dek nov 2026,45.5,0.0
 El Rosario · Olancho,2025-06-01,1er dek jun 2025,100.0,66.5
 El Rosario · Olancho,2025-06-11,2do dek jun 2025,41.0,8.5
 El Rosario · Olancho,2025-06-21,3er dek jun 2025,6.5,0.0
@@ -787,8 +697,8 @@ El Rosario · Olancho,2026-09-21,3er dek sep 2026,100.0,100.0
 El Rosario · Olancho,2026-10-01,1er dek oct 2026,100.0,100.0
 El Rosario · Olancho,2026-10-21,3er dek oct 2026,100.0,100.0
 El Rosario · Olancho,2026-11-01,1er dek nov 2026,100.0,100.0
-Gualaco · Olancho,2025-05-11,2do dek may 2025,0.0,0.0
-Gualaco · Olancho,2025-05-21,3er dek may 2025,32.5,22.0
+El Rosario · Olancho,2026-11-11,2do dek nov 2026,100.0,100.0
+El Rosario · Olancho,2026-11-21,3er dek nov 2026,100.0,100.0
 Gualaco · Olancho,2025-06-01,1er dek jun 2025,35.5,15.0
 Gualaco · Olancho,2025-06-11,2do dek jun 2025,16.5,13.0
 Gualaco · Olancho,2025-06-21,3er dek jun 2025,1.0,1.5
@@ -836,7 +746,8 @@ Gualaco · Olancho,2026-10-01,1er dek oct 2026,23.5,44.5
 Gualaco · Olancho,2026-10-11,2do dek oct 2026,15.5,45.5
 Gualaco · Olancho,2026-10-21,3er dek oct 2026,13.0,38.5
 Gualaco · Olancho,2026-11-01,1er dek nov 2026,10.0,34.0
-Jano · Olancho,2025-05-21,3er dek may 2025,100.0,25.0
+Gualaco · Olancho,2026-11-11,2do dek nov 2026,11.5,30.5
+Gualaco · Olancho,2026-11-21,3er dek nov 2026,9.5,31.0
 Jano · Olancho,2025-06-11,2do dek jun 2025,0.0,0.0
 Jano · Olancho,2025-07-11,2do dek jul 2025,0.0,0.0
 Jano · Olancho,2025-07-21,3er dek jul 2025,0.0,0.0
@@ -873,7 +784,8 @@ Jano · Olancho,2026-10-01,1er dek oct 2026,100.0,14.5
 Jano · Olancho,2026-10-11,2do dek oct 2026,0.0,0.0
 Jano · Olancho,2026-10-21,3er dek oct 2026,100.0,14.5
 Jano · Olancho,2026-11-01,1er dek nov 2026,0.0,14.5
-Salama · Olancho,2025-05-21,3er dek may 2025,64.5,100.0
+Jano · Olancho,2026-11-11,2do dek nov 2026,0.0,14.5
+Jano · Olancho,2026-11-21,3er dek nov 2026,0.0,14.5
 Salama · Olancho,2025-06-01,1er dek jun 2025,71.5,50.0
 Salama · Olancho,2025-06-21,3er dek jun 2025,0.0,0.0
 Salama · Olancho,2025-07-01,1er dek jul 2025,9.0,0.0
@@ -914,8 +826,8 @@ Salama · Olancho,2026-10-01,1er dek oct 2026,94.0,80.0
 Salama · Olancho,2026-10-11,2do dek oct 2026,100.0,100.0
 Salama · Olancho,2026-10-21,3er dek oct 2026,76.5,80.0
 Salama · Olancho,2026-11-01,1er dek nov 2026,64.5,80.0
-Yocon · Olancho,2025-05-11,2do dek may 2025,0.0,0.0
-Yocon · Olancho,2025-05-21,3er dek may 2025,5.5,24.0
+Salama · Olancho,2026-11-11,2do dek nov 2026,69.0,100.0
+Salama · Olancho,2026-11-21,3er dek nov 2026,80.0,75.0
 Yocon · Olancho,2025-06-01,1er dek jun 2025,19.0,0.0
 Yocon · Olancho,2025-06-11,2do dek jun 2025,12.0,7.5
 Yocon · Olancho,2025-06-21,3er dek jun 2025,0.0,0.0
@@ -958,8 +870,8 @@ Yocon · Olancho,2026-10-01,1er dek oct 2026,94.5,45.0
 Yocon · Olancho,2026-10-11,2do dek oct 2026,100.0,66.5
 Yocon · Olancho,2026-10-21,3er dek oct 2026,70.0,47.0
 Yocon · Olancho,2026-11-01,1er dek nov 2026,65.0,41.0
-Alauca · Paraiso,2025-05-11,2do dek may 2025,21.5,24.5
-Alauca · Paraiso,2025-05-21,3er dek may 2025,48.5,55.0
+Yocon · Olancho,2026-11-11,2do dek nov 2026,55.0,47.0
+Yocon · Olancho,2026-11-21,3er dek nov 2026,55.0,47.0
 Alauca · Paraiso,2025-06-01,1er dek jun 2025,25.0,55.0
 Alauca · Paraiso,2025-06-11,2do dek jun 2025,10.5,11.0
 Alauca · Paraiso,2025-06-21,3er dek jun 2025,0.0,16.0
@@ -999,8 +911,8 @@ Alauca · Paraiso,2026-10-01,1er dek oct 2026,34.5,26.5
 Alauca · Paraiso,2026-10-11,2do dek oct 2026,15.0,3.0
 Alauca · Paraiso,2026-10-21,3er dek oct 2026,17.0,23.0
 Alauca · Paraiso,2026-11-01,1er dek nov 2026,12.5,16.0
-Danli · Paraiso,2025-05-11,2do dek may 2025,16.5,16.5
-Danli · Paraiso,2025-05-21,3er dek may 2025,78.5,87.0
+Alauca · Paraiso,2026-11-11,2do dek nov 2026,7.0,24.0
+Alauca · Paraiso,2026-11-21,3er dek nov 2026,7.0,16.0
 Danli · Paraiso,2025-06-01,1er dek jun 2025,75.5,60.0
 Danli · Paraiso,2025-06-11,2do dek jun 2025,35.0,95.0
 Danli · Paraiso,2025-06-21,3er dek jun 2025,42.0,77.0
@@ -1050,7 +962,8 @@ Danli · Paraiso,2026-10-01,1er dek oct 2026,24.5,25.5
 Danli · Paraiso,2026-10-11,2do dek oct 2026,18.0,19.5
 Danli · Paraiso,2026-10-21,3er dek oct 2026,19.0,20.0
 Danli · Paraiso,2026-11-01,1er dek nov 2026,18.0,21.5
-Jacaleapa · Paraiso,2025-05-21,3er dek may 2025,17.5,100.0
+Danli · Paraiso,2026-11-11,2do dek nov 2026,22.5,22.0
+Danli · Paraiso,2026-11-21,3er dek nov 2026,18.5,13.0
 Jacaleapa · Paraiso,2025-06-01,1er dek jun 2025,18.0,50.0
 Jacaleapa · Paraiso,2025-07-11,2do dek jul 2025,22.0,20.0
 Jacaleapa · Paraiso,2025-07-21,3er dek jul 2025,15.5,0.0
@@ -1088,3 +1001,125 @@ Jacaleapa · Paraiso,2026-10-01,1er dek oct 2026,7.5,40.0
 Jacaleapa · Paraiso,2026-10-11,2do dek oct 2026,0.0,0.0
 Jacaleapa · Paraiso,2026-10-21,3er dek oct 2026,0.0,20.0
 Jacaleapa · Paraiso,2026-11-01,1er dek nov 2026,0.0,0.0
+Jacaleapa · Paraiso,2026-11-11,2do dek nov 2026,0.0,0.0
+Jacaleapa · Paraiso,2026-11-21,3er dek nov 2026,0.0,0.0
+Oropoli · Paraiso,2025-06-01,1er dek jun 2025,43.0,20.0
+Oropoli · Paraiso,2025-06-11,2do dek jun 2025,9.0,7.0
+Oropoli · Paraiso,2025-06-21,3er dek jun 2025,4.5,0.0
+Oropoli · Paraiso,2025-07-01,1er dek jul 2025,2.0,5.5
+Oropoli · Paraiso,2025-07-11,2do dek jul 2025,2.0,4.5
+Oropoli · Paraiso,2025-07-21,3er dek jul 2025,0.0,4.5
+Oropoli · Paraiso,2025-08-01,1er dek ago 2025,0.0,2.5
+Oropoli · Paraiso,2025-08-11,2do dek ago 2025,0.0,2.5
+Oropoli · Paraiso,2025-08-21,3er dek ago 2025,0.0,7.0
+Oropoli · Paraiso,2025-09-01,1er dek sep 2025,0.0,11.0
+Oropoli · Paraiso,2025-09-11,2do dek sep 2025,3.0,2.5
+Oropoli · Paraiso,2025-09-21,3er dek sep 2025,0.0,5.0
+Oropoli · Paraiso,2025-10-01,1er dek oct 2025,0.0,2.5
+Oropoli · Paraiso,2025-10-11,2do dek oct 2025,0.0,2.5
+Oropoli · Paraiso,2025-10-21,3er dek oct 2025,0.0,0.0
+Oropoli · Paraiso,2025-11-01,1er dek nov 2025,0.0,0.0
+Oropoli · Paraiso,2025-11-11,2do dek nov 2025,0.0,0.0
+Oropoli · Paraiso,2025-11-21,3er dek nov 2025,0.0,0.0
+Oropoli · Paraiso,2025-12-01,1er dek dic 2025,0.0,0.0
+Oropoli · Paraiso,2025-12-11,2do dek dic 2025,0.0,0.0
+Oropoli · Paraiso,2025-12-21,3er dek dic 2025,0.0,0.0
+Oropoli · Paraiso,2026-01-01,1er dek ene 2026,0.0,0.0
+Oropoli · Paraiso,2026-05-11,2do dek may 2026,100.0,0.0
+Oropoli · Paraiso,2026-05-21,3er dek may 2026,69.5,68.0
+Oropoli · Paraiso,2026-06-01,1er dek jun 2026,25.0,25.0
+Oropoli · Paraiso,2026-06-11,2do dek jun 2026,8.5,8.5
+Oropoli · Paraiso,2026-06-21,3er dek jun 2026,5.5,16.0
+Oropoli · Paraiso,2026-07-01,1er dek jul 2026,5.5,5.5
+Oropoli · Paraiso,2026-07-11,2do dek jul 2026,2.0,7.0
+Oropoli · Paraiso,2026-07-21,3er dek jul 2026,2.5,5.5
+Oropoli · Paraiso,2026-08-01,1er dek ago 2026,2.5,5.5
+Oropoli · Paraiso,2026-08-11,2do dek ago 2026,0.0,12.5
+Oropoli · Paraiso,2026-08-21,3er dek ago 2026,4.0,13.0
+Oropoli · Paraiso,2026-09-01,1er dek sep 2026,9.0,29.5
+Oropoli · Paraiso,2026-09-11,2do dek sep 2026,19.0,19.0
+Oropoli · Paraiso,2026-09-21,3er dek sep 2026,16.5,14.5
+Oropoli · Paraiso,2026-10-01,1er dek oct 2026,16.5,16.5
+Oropoli · Paraiso,2026-10-11,2do dek oct 2026,13.5,10.0
+Oropoli · Paraiso,2026-10-21,3er dek oct 2026,16.5,16.5
+Oropoli · Paraiso,2026-11-01,1er dek nov 2026,8.0,17.0
+Oropoli · Paraiso,2026-11-11,2do dek nov 2026,8.5,12.0
+Oropoli · Paraiso,2026-11-21,3er dek nov 2026,6.0,9.5
+Potrerillos · Paraiso,2025-06-01,1er dek jun 2025,100.0,0.0
+Potrerillos · Paraiso,2025-07-11,2do dek jul 2025,20.0,6.5
+Potrerillos · Paraiso,2025-07-21,3er dek jul 2025,4.5,4.0
+Potrerillos · Paraiso,2025-08-01,1er dek ago 2025,0.0,3.5
+Potrerillos · Paraiso,2025-08-11,2do dek ago 2025,0.0,3.0
+Potrerillos · Paraiso,2025-08-21,3er dek ago 2025,0.0,0.0
+Potrerillos · Paraiso,2025-09-01,1er dek sep 2025,6.5,0.0
+Potrerillos · Paraiso,2025-09-11,2do dek sep 2025,0.0,0.0
+Potrerillos · Paraiso,2025-09-21,3er dek sep 2025,0.0,0.0
+Potrerillos · Paraiso,2025-10-01,1er dek oct 2025,0.0,0.0
+Potrerillos · Paraiso,2025-10-11,2do dek oct 2025,0.0,0.0
+Potrerillos · Paraiso,2025-10-21,3er dek oct 2025,0.0,0.0
+Potrerillos · Paraiso,2025-11-01,1er dek nov 2025,0.0,0.0
+Potrerillos · Paraiso,2025-11-11,2do dek nov 2025,0.0,0.0
+Potrerillos · Paraiso,2025-11-21,3er dek nov 2025,0.0,0.0
+Potrerillos · Paraiso,2025-12-11,2do dek dic 2025,0.0,0.0
+Potrerillos · Paraiso,2025-12-21,3er dek dic 2025,0.0,0.0
+Potrerillos · Paraiso,2026-01-01,1er dek ene 2026,0.0,0.0
+Potrerillos · Paraiso,2026-05-21,3er dek may 2026,63.0,83.5
+Potrerillos · Paraiso,2026-06-01,1er dek jun 2026,91.5,50.0
+Potrerillos · Paraiso,2026-06-11,2do dek jun 2026,34.5,28.5
+Potrerillos · Paraiso,2026-06-21,3er dek jun 2026,30.5,16.5
+Potrerillos · Paraiso,2026-07-01,1er dek jul 2026,10.5,11.0
+Potrerillos · Paraiso,2026-07-11,2do dek jul 2026,3.5,3.5
+Potrerillos · Paraiso,2026-07-21,3er dek jul 2026,0.0,0.0
+Potrerillos · Paraiso,2026-08-01,1er dek ago 2026,0.0,6.5
+Potrerillos · Paraiso,2026-08-11,2do dek ago 2026,5.5,22.0
+Potrerillos · Paraiso,2026-08-21,3er dek ago 2026,16.5,28.5
+Potrerillos · Paraiso,2026-09-01,1er dek sep 2026,25.0,43.5
+Potrerillos · Paraiso,2026-09-11,2do dek sep 2026,28.5,24.0
+Potrerillos · Paraiso,2026-09-21,3er dek sep 2026,23.0,20.0
+Potrerillos · Paraiso,2026-10-01,1er dek oct 2026,15.0,15.5
+Potrerillos · Paraiso,2026-10-11,2do dek oct 2026,0.0,27.5
+Potrerillos · Paraiso,2026-10-21,3er dek oct 2026,3.5,9.5
+Potrerillos · Paraiso,2026-11-01,1er dek nov 2026,0.0,0.0
+Potrerillos · Paraiso,2026-11-11,2do dek nov 2026,0.0,4.5
+Potrerillos · Paraiso,2026-11-21,3er dek nov 2026,0.0,0.0
+San Matias · Paraiso,2025-06-01,1er dek jun 2025,50.0,50.0
+San Matias · Paraiso,2025-06-11,2do dek jun 2025,33.5,40.0
+San Matias · Paraiso,2025-06-21,3er dek jun 2025,64.5,44.0
+San Matias · Paraiso,2025-07-01,1er dek jul 2025,0.0,22.0
+San Matias · Paraiso,2025-07-11,2do dek jul 2025,22.0,36.0
+San Matias · Paraiso,2025-07-21,3er dek jul 2025,15.0,17.5
+San Matias · Paraiso,2025-08-01,1er dek ago 2025,7.5,7.0
+San Matias · Paraiso,2025-08-11,2do dek ago 2025,7.5,3.0
+San Matias · Paraiso,2025-08-21,3er dek ago 2025,0.0,0.0
+San Matias · Paraiso,2025-09-01,1er dek sep 2025,17.5,20.5
+San Matias · Paraiso,2025-09-11,2do dek sep 2025,21.5,13.0
+San Matias · Paraiso,2025-09-21,3er dek sep 2025,33.5,13.0
+San Matias · Paraiso,2025-10-01,1er dek oct 2025,13.0,9.5
+San Matias · Paraiso,2025-10-11,2do dek oct 2025,4.5,0.0
+San Matias · Paraiso,2025-10-21,3er dek oct 2025,6.5,0.0
+San Matias · Paraiso,2025-11-01,1er dek nov 2025,0.0,0.0
+San Matias · Paraiso,2025-11-11,2do dek nov 2025,0.0,0.0
+San Matias · Paraiso,2025-11-21,3er dek nov 2025,0.0,0.0
+San Matias · Paraiso,2025-12-01,1er dek dic 2025,0.0,0.0
+San Matias · Paraiso,2025-12-11,2do dek dic 2025,0.0,0.0
+San Matias · Paraiso,2025-12-21,3er dek dic 2025,0.0,0.0
+San Matias · Paraiso,2026-05-11,2do dek may 2026,100.0,100.0
+San Matias · Paraiso,2026-05-21,3er dek may 2026,100.0,96.0
+San Matias · Paraiso,2026-06-01,1er dek jun 2026,93.5,94.0
+San Matias · Paraiso,2026-06-11,2do dek jun 2026,94.5,81.0
+San Matias · Paraiso,2026-06-21,3er dek jun 2026,85.0,72.0
+San Matias · Paraiso,2026-07-01,1er dek jul 2026,55.5,58.5
+San Matias · Paraiso,2026-07-11,2do dek jul 2026,15.0,51.5
+San Matias · Paraiso,2026-07-21,3er dek jul 2026,4.0,29.5
+San Matias · Paraiso,2026-08-01,1er dek ago 2026,3.5,25.0
+San Matias · Paraiso,2026-08-11,2do dek ago 2026,5.0,27.5
+San Matias · Paraiso,2026-08-21,3er dek ago 2026,13.0,40.0
+San Matias · Paraiso,2026-09-01,1er dek sep 2026,35.0,57.0
+San Matias · Paraiso,2026-09-11,2do dek sep 2026,65.0,59.5
+San Matias · Paraiso,2026-09-21,3er dek sep 2026,65.0,70.0
+San Matias · Paraiso,2026-10-01,1er dek oct 2026,69.5,74.0
+San Matias · Paraiso,2026-10-11,2do dek oct 2026,50.0,50.0
+San Matias · Paraiso,2026-10-21,3er dek oct 2026,39.0,61.5
+San Matias · Paraiso,2026-11-01,1er dek nov 2026,15.5,32.0
+San Matias · Paraiso,2026-11-11,2do dek nov 2026,25.0,58.0
+San Matias · Paraiso,2026-11-21,3er dek nov 2026,17.5,32.5

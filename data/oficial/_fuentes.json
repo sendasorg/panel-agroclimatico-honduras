@@ -1,20 +1,20 @@
 {
   "asi_dekad_s1": {
-    "descargado": "2026-11-13",
+    "descargado": "2026-12-08",
     "url": "https://www.fao.org/giews/earthobservation/asis/data/country/HND/MAP_ASI/DATA/ASI_Dekad_Season1_data.csv",
-    "filas": 24277,
-    "sha256": "0a9bcc45113efbead2ec2c7e06a7dea7890f3c10da81a8cc1000a8e0f9592f53"
+    "filas": 24311,
+    "sha256": "0b2fa8350bd57dffb5fed294a68f56a6f2d02847dd47b3fb205b4f0a9e7b8072"
   },
   "rain_dekad": {
-    "descargado": "2026-11-13",
+    "descargado": "2026-12-08",
     "url": "https://www.fao.org/giews/earthobservation/asis/data/country/HND/GRAPH_RAIN_AGRI/rain_adm1_data.csv",
-    "filas": 23172,
-    "sha256": "3198cf56bc9dc6bfcaa35e94fd1c0f6f9250c9f1e12bd4058640dc6719865c44"
+    "filas": 23206,
+    "sha256": "b4531e8fd5b7bcaf493c123daf8bcb67322e93f02f877018633b16a2663a5994"
   },
   "vci_dekad": {
-    "descargado": "2026-11-13",
+    "descargado": "2026-12-08",
     "url": "https://www.fao.org/giews/earthobservation/asis/data/country/HND/MAP_NDVI_ANOMALY/DATA/vci_adm1_dekad_data.csv",
-    "filas": 27775,
-    "sha256": "f4ccf152ef2f978669f05cd36858abbb7a369cb7fc440268b18e5de1632d3424"
+    "filas": 27811,
+    "sha256": "77271d25997256a209b7cf2b0bea8705390d6aa85d65d8cd979a93454dab82a3"
   }
 }
