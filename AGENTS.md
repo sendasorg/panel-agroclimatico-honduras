@@ -6,13 +6,17 @@ panel y cómo correrlo está en [README.md](README.md).
 ## Dónde vive el trabajo
 
 Sendas reparte el trabajo en cuatro lugares. Pon cada cosa en su lugar y
-enlaza en vez de copiar.
+enlaza en vez de copiar. Las reglas canónicas están en
+[Product development process](https://app.notion.com/p/36178a9eb78680acba18d98209f7219c) en Notion; esta sección es la copia para
+agentes, y esa página manda si no coinciden.
 
 - **Issues de producto** (lo que la gente va a notar): Linear, equipo
   Technology, proyecto [Panel agroclimático de Honduras](https://linear.app/sendasorg/project/panel-agroclimatico-de-honduras-39dd1bc11ee9).
-- **Desgloses técnicos, bugs y seguimientos:** GitHub issues de este
-  repositorio. Si uno corresponde a un issue de Linear, enlázalos en ambos
-  sentidos.
+- **Desgloses técnicos, bugs que solo afectan a ingeniería y seguimientos:**
+  GitHub issues de este repositorio. Un bug que un usuario notaría va en
+  Linear, sin importar cómo se encontró. Si un issue de GitHub corresponde a
+  uno de Linear, enlázalos en ambos sentidos. Los agentes abren issues de
+  GitHub libremente; en Linear los dejan en Triage y una persona los acepta.
 - **Diseño, de producto y técnico** (RFCs, especificaciones): Notion. Enlaza el
   documento desde aquí; no lo copies.
 - **Documentación para agentes** (instalación, pruebas, despliegue, reglas que
