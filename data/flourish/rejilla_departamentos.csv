@@ -1,6 +1,4 @@
 departamento,fecha,dekad,ASI %
-Atlantida,2025-05-11,2do dek may 2025,0.0
-Atlantida,2025-05-21,3er dek may 2025,0.0
 Atlantida,2025-06-01,1er dek jun 2025,0.0
 Atlantida,2025-06-11,2do dek jun 2025,0.0
 Atlantida,2025-06-21,3er dek jun 2025,0.0
@@ -53,8 +51,8 @@ Atlantida,2026-10-01,1er dek oct 2026,0.32
 Atlantida,2026-10-11,2do dek oct 2026,0.49
 Atlantida,2026-10-21,3er dek oct 2026,0.0
 Atlantida,2026-11-01,1er dek nov 2026,0.0
-Choluteca,2025-05-11,2do dek may 2025,2.05
-Choluteca,2025-05-21,3er dek may 2025,10.72
+Atlantida,2026-11-11,2do dek nov 2026,0.0
+Atlantida,2026-11-21,3er dek nov 2026,0.0
 Choluteca,2025-06-01,1er dek jun 2025,16.14
 Choluteca,2025-06-11,2do dek jun 2025,11.56
 Choluteca,2025-06-21,3er dek jun 2025,6.58
@@ -102,8 +100,8 @@ Choluteca,2026-10-01,1er dek oct 2026,77.67
 Choluteca,2026-10-11,2do dek oct 2026,70.52
 Choluteca,2026-10-21,3er dek oct 2026,67.62
 Choluteca,2026-11-01,1er dek nov 2026,64.64
-Colon,2025-05-11,2do dek may 2025,0.0
-Colon,2025-05-21,3er dek may 2025,5.74
+Choluteca,2026-11-11,2do dek nov 2026,62.17
+Choluteca,2026-11-21,3er dek nov 2026,60.27
 Colon,2025-06-01,1er dek jun 2025,4.32
 Colon,2025-06-11,2do dek jun 2025,0.46
 Colon,2025-06-21,3er dek jun 2025,0.44
@@ -156,8 +154,8 @@ Colon,2026-10-01,1er dek oct 2026,3.92
 Colon,2026-10-11,2do dek oct 2026,2.95
 Colon,2026-10-21,3er dek oct 2026,2.19
 Colon,2026-11-01,1er dek nov 2026,1.86
-Comayagua,2025-05-11,2do dek may 2025,4.75
-Comayagua,2025-05-21,3er dek may 2025,29.56
+Colon,2026-11-11,2do dek nov 2026,0.74
+Colon,2026-11-21,3er dek nov 2026,0.73
 Comayagua,2025-06-01,1er dek jun 2025,13.7
 Comayagua,2025-06-11,2do dek jun 2025,7.06
 Comayagua,2025-06-21,3er dek jun 2025,3.1
@@ -206,8 +204,8 @@ Comayagua,2026-10-01,1er dek oct 2026,13.19
 Comayagua,2026-10-11,2do dek oct 2026,10.39
 Comayagua,2026-10-21,3er dek oct 2026,11.28
 Comayagua,2026-11-01,1er dek nov 2026,11.27
-Copan,2025-05-11,2do dek may 2025,5.31
-Copan,2025-05-21,3er dek may 2025,18.19
+Comayagua,2026-11-11,2do dek nov 2026,14.41
+Comayagua,2026-11-21,3er dek nov 2026,13.45
 Copan,2025-06-01,1er dek jun 2025,1.85
 Copan,2025-06-11,2do dek jun 2025,0.0
 Copan,2025-06-21,3er dek jun 2025,0.72
@@ -259,8 +257,8 @@ Copan,2026-10-01,1er dek oct 2026,16.37
 Copan,2026-10-11,2do dek oct 2026,8.74
 Copan,2026-10-21,3er dek oct 2026,10.56
 Copan,2026-11-01,1er dek nov 2026,8.99
-Cortes,2025-05-11,2do dek may 2025,0.0
-Cortes,2025-05-21,3er dek may 2025,26.45
+Copan,2026-11-11,2do dek nov 2026,17.8
+Copan,2026-11-21,3er dek nov 2026,9.23
 Cortes,2025-06-01,1er dek jun 2025,6.61
 Cortes,2025-06-11,2do dek jun 2025,3.06
 Cortes,2025-06-21,3er dek jun 2025,0.69
@@ -313,8 +311,8 @@ Cortes,2026-10-01,1er dek oct 2026,16.43
 Cortes,2026-10-11,2do dek oct 2026,15.37
 Cortes,2026-10-21,3er dek oct 2026,14.67
 Cortes,2026-11-01,1er dek nov 2026,13.51
-Francisco Morazan,2025-05-11,2do dek may 2025,8.75
-Francisco Morazan,2025-05-21,3er dek may 2025,23.86
+Cortes,2026-11-11,2do dek nov 2026,12.41
+Cortes,2026-11-21,3er dek nov 2026,10.8
 Francisco Morazan,2025-06-01,1er dek jun 2025,15.01
 Francisco Morazan,2025-06-11,2do dek jun 2025,6.1
 Francisco Morazan,2025-06-21,3er dek jun 2025,3.03
@@ -366,8 +364,8 @@ Francisco Morazan,2026-10-01,1er dek oct 2026,42.83
 Francisco Morazan,2026-10-11,2do dek oct 2026,23.64
 Francisco Morazan,2026-10-21,3er dek oct 2026,34.66
 Francisco Morazan,2026-11-01,1er dek nov 2026,30.51
-Gracias A Dios,2025-05-11,2do dek may 2025,0.0
-Gracias A Dios,2025-05-21,3er dek may 2025,49.43
+Francisco Morazan,2026-11-11,2do dek nov 2026,31.37
+Francisco Morazan,2026-11-21,3er dek nov 2026,30.43
 Gracias A Dios,2025-06-01,1er dek jun 2025,4.16
 Gracias A Dios,2025-06-11,2do dek jun 2025,0.0
 Gracias A Dios,2025-06-21,3er dek jun 2025,0.0
@@ -420,8 +418,8 @@ Gracias A Dios,2026-10-01,1er dek oct 2026,19.65
 Gracias A Dios,2026-10-11,2do dek oct 2026,13.14
 Gracias A Dios,2026-10-21,3er dek oct 2026,10.87
 Gracias A Dios,2026-11-01,1er dek nov 2026,5.82
-Intibuca,2025-05-11,2do dek may 2025,0.58
-Intibuca,2025-05-21,3er dek may 2025,0.63
+Gracias A Dios,2026-11-11,2do dek nov 2026,10.01
+Gracias A Dios,2026-11-21,3er dek nov 2026,9.59
 Intibuca,2025-06-01,1er dek jun 2025,1.15
 Intibuca,2025-06-11,2do dek jun 2025,0.0
 Intibuca,2025-06-21,3er dek jun 2025,0.0
@@ -474,8 +472,8 @@ Intibuca,2026-10-01,1er dek oct 2026,10.88
 Intibuca,2026-10-11,2do dek oct 2026,11.63
 Intibuca,2026-10-21,3er dek oct 2026,8.99
 Intibuca,2026-11-01,1er dek nov 2026,14.82
-La Paz,2025-05-11,2do dek may 2025,0.12
-La Paz,2025-05-21,3er dek may 2025,2.38
+Intibuca,2026-11-11,2do dek nov 2026,9.92
+Intibuca,2026-11-21,3er dek nov 2026,8.66
 La Paz,2025-06-01,1er dek jun 2025,4.14
 La Paz,2025-06-11,2do dek jun 2025,0.87
 La Paz,2025-06-21,3er dek jun 2025,0.0
@@ -523,8 +521,8 @@ La Paz,2026-10-01,1er dek oct 2026,5.11
 La Paz,2026-10-11,2do dek oct 2026,3.91
 La Paz,2026-10-21,3er dek oct 2026,3.89
 La Paz,2026-11-01,1er dek nov 2026,5.03
-Lempira,2025-05-11,2do dek may 2025,0.26
-Lempira,2025-05-21,3er dek may 2025,7.13
+La Paz,2026-11-11,2do dek nov 2026,4.15
+La Paz,2026-11-21,3er dek nov 2026,4.55
 Lempira,2025-06-01,1er dek jun 2025,3.46
 Lempira,2025-06-11,2do dek jun 2025,1.54
 Lempira,2025-06-21,3er dek jun 2025,0.0
@@ -576,8 +574,8 @@ Lempira,2026-10-01,1er dek oct 2026,7.08
 Lempira,2026-10-11,2do dek oct 2026,7.77
 Lempira,2026-10-21,3er dek oct 2026,6.99
 Lempira,2026-11-01,1er dek nov 2026,6.83
-Ocotepeque,2025-05-11,2do dek may 2025,0.56
-Ocotepeque,2025-05-21,3er dek may 2025,7.68
+Lempira,2026-11-11,2do dek nov 2026,8.81
+Lempira,2026-11-21,3er dek nov 2026,8.84
 Ocotepeque,2025-06-01,1er dek jun 2025,2.44
 Ocotepeque,2025-06-11,2do dek jun 2025,0.91
 Ocotepeque,2025-06-21,3er dek jun 2025,0.62
@@ -623,8 +621,8 @@ Ocotepeque,2026-10-01,1er dek oct 2026,9.06
 Ocotepeque,2026-10-11,2do dek oct 2026,7.76
 Ocotepeque,2026-10-21,3er dek oct 2026,7.04
 Ocotepeque,2026-11-01,1er dek nov 2026,6.09
-Olancho,2025-05-11,2do dek may 2025,5.42
-Olancho,2025-05-21,3er dek may 2025,26.57
+Ocotepeque,2026-11-11,2do dek nov 2026,5.54
+Ocotepeque,2026-11-21,3er dek nov 2026,6.78
 Olancho,2025-06-01,1er dek jun 2025,25.0
 Olancho,2025-06-11,2do dek jun 2025,8.53
 Olancho,2025-06-21,3er dek jun 2025,4.72
@@ -674,8 +672,8 @@ Olancho,2026-10-01,1er dek oct 2026,31.38
 Olancho,2026-10-11,2do dek oct 2026,26.49
 Olancho,2026-10-21,3er dek oct 2026,24.36
 Olancho,2026-11-01,1er dek nov 2026,21.08
-Paraiso,2025-05-11,2do dek may 2025,16.47
-Paraiso,2025-05-21,3er dek may 2025,50.91
+Olancho,2026-11-11,2do dek nov 2026,23.75
+Olancho,2026-11-21,3er dek nov 2026,22.88
 Paraiso,2025-06-01,1er dek jun 2025,46.61
 Paraiso,2025-06-11,2do dek jun 2025,23.78
 Paraiso,2025-06-21,3er dek jun 2025,23.51
@@ -727,8 +725,8 @@ Paraiso,2026-10-01,1er dek oct 2026,25.94
 Paraiso,2026-10-11,2do dek oct 2026,18.61
 Paraiso,2026-10-21,3er dek oct 2026,17.42
 Paraiso,2026-11-01,1er dek nov 2026,13.99
-Santa Barbara,2025-05-11,2do dek may 2025,7.3
-Santa Barbara,2025-05-21,3er dek may 2025,41.65
+Paraiso,2026-11-11,2do dek nov 2026,15.18
+Paraiso,2026-11-21,3er dek nov 2026,13.07
 Santa Barbara,2025-06-01,1er dek jun 2025,6.74
 Santa Barbara,2025-06-11,2do dek jun 2025,2.41
 Santa Barbara,2025-06-21,3er dek jun 2025,0.0
@@ -781,8 +779,8 @@ Santa Barbara,2026-10-01,1er dek oct 2026,8.42
 Santa Barbara,2026-10-11,2do dek oct 2026,2.69
 Santa Barbara,2026-10-21,3er dek oct 2026,2.6
 Santa Barbara,2026-11-01,1er dek nov 2026,3.93
-Valle,2025-05-11,2do dek may 2025,0.0
-Valle,2025-05-21,3er dek may 2025,0.0
+Santa Barbara,2026-11-11,2do dek nov 2026,6.42
+Santa Barbara,2026-11-21,3er dek nov 2026,5.61
 Valle,2025-06-01,1er dek jun 2025,0.0
 Valle,2025-06-11,2do dek jun 2025,0.0
 Valle,2025-06-21,3er dek jun 2025,0.0
@@ -825,8 +823,8 @@ Valle,2026-10-01,1er dek oct 2026,88.76
 Valle,2026-10-11,2do dek oct 2026,83.92
 Valle,2026-10-21,3er dek oct 2026,82.47
 Valle,2026-11-01,1er dek nov 2026,81.49
-Yoro,2025-05-11,2do dek may 2025,6.28
-Yoro,2025-05-21,3er dek may 2025,37.68
+Valle,2026-11-11,2do dek nov 2026,78.85
+Valle,2026-11-21,3er dek nov 2026,76.5
 Yoro,2025-06-01,1er dek jun 2025,17.91
 Yoro,2025-06-11,2do dek jun 2025,7.56
 Yoro,2025-06-21,3er dek jun 2025,1.47
@@ -877,3 +875,5 @@ Yoro,2026-10-01,1er dek oct 2026,17.66
 Yoro,2026-10-11,2do dek oct 2026,12.53
 Yoro,2026-10-21,3er dek oct 2026,13.44
 Yoro,2026-11-01,1er dek nov 2026,9.73
+Yoro,2026-11-11,2do dek nov 2026,9.73
+Yoro,2026-11-21,3er dek nov 2026,10.19
